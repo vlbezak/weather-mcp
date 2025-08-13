@@ -215,6 +215,12 @@ secrets.json
 .local/
 .cache/
 
+# MCP Serena metadata
+.serena/
+
+# Claude Code local settings
+.claude/settings.local.json
+
 # Testing artifacts
 .coverage
 htmlcov/
